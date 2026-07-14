@@ -1,0 +1,4 @@
+marshmallow>=3.20.0
+
+# Installs the generic generator tool directly from your central repo
+git+https://github.com/nbparekh/api-swagger-generator@main

@@ -3,11 +3,18 @@
     "title": "User Profile Microservice",
     "version": "1.1.0",
     "openapi_version": "3.0.2",
-    "description": "Handles user profiles and identity data."
+    "description": "Handles secured user profiles with address arrays."
   },
   "settings": {
     "handlers_directory": "src/handlers",
     "output_file": "openapi.yaml",
     "format": "yaml"
+  },
+  "security_schemes": {
+    "CognitoAuth": {
+      "type": "http",
+      "scheme": "bearer",
+      "bearerFormat": "JWT"
+    }
   }
 }

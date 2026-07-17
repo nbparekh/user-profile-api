@@ -1,0 +1,21 @@
+post:
+  description: Updates and fetches profile details along with array data structures.
+  security:
+    - CognitoAuth: []
+  parameters:
+    - in: header
+      name: X-Correlation-ID
+      required: true
+      schema:
+        type: string
+      description: Tracing identifier block.
+    - in: body
+      name: body
+      required: true
+      schema:
+        $ref: '#/components/schemas/UserRequest'
+  responses:
+    200:
+      description: Profile processed successfully.
+      schema:
+        $ref: '#/components/schemas/UserResponse'
